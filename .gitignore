@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+venv_analysis/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Django
+db.sqlite3
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Charts are generated dynamically, but we keep them for demo
+# analysis/static/charts/
